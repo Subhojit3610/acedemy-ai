@@ -1,0 +1,29 @@
+# Web API
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic[email]==2.13.5
+python-dotenv==1.2.3
+
+# Database
+sqlalchemy==2.1.9
+psycopg2-binary==2.9.13
+
+# Auth
+bcrypt==5.0.0
+pyjwt==2.15.0
+
+# LLM + RAG
+langchain-core==1.8.5
+langchain-openai==1.8.5
+openai==3.60.0
+pinecone==10.3.0
+
+# PDF ingestion for RAG
+pypdf==6.17.0
+
+# Admin bug-fix assistant (reads the GitHub repo)
+pygithub==2.10.0
+
+# Tests
+pytest
+httpx==0.29.0
